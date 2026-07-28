@@ -168,11 +168,11 @@ Diffusion_s는 Train Loss 1.17로 가장 낮은 값을 기록해 학습 데이�
 [1] 한국PCB&반도체패키징산업협회(KPCA), 세부제조공정 (KPCA 자료), Seoul, South Korea, Available: <https://www.kpca.or.kr/file/cont2_t6>
 [2] IPC, Acceptability of Printed Boards (IPC-A-600G), Bannockburn, IL, USA, 2004.
 [3] L. Liu, W. Ouyang, X. Wang, P. Fieguth, J. Chen, X. Liu, M. Pietikäinen, "Deep learning for generic object detection: A survey", International Journal of Computer Vision, Vol. 128, No. 2, pp. 261-318, 2020. DOI: 10.1007/s11263-019-01247-4
-[4] S. Ren, K. He, R. Girshick, J. Sun, "Faster R-CNN: Towards Real-Time Object Detection with Region Proposal Networks", in Advances in Neural Information Processing Systems (NIPS), Montreal: Canada, pp. 91-99, 2015. DOI: 10.1109/TPAMI.2016.2577031
+[4] S. Ren, K. He, R. Girshick, J. Sun, "Faster R-CNN: Towards Real-Time Object Detection with Region Proposal Networks", IEEE Transactions on Pattern Analysis and Machine Intelligence, Vol. 39, No. 6, pp. 1137-1149, 2017. DOI: 10.1109/TPAMI.2016.2577031
 [5] J. Redmon, S. Divvala, R. Girshick, A. Farhadi, "You Only Look Once: Unified, Real-Time Object Detection", in Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition (CVPR), Las Vegas: NV, pp. 779-788, 2016. DOI: 10.1109/CVPR.2016.91
 [6] C. Shorten, M. Khoshgoftaar, "A survey on image data augmentation for deep learning", Journal of Big Data, Vol. 6, No. 1, pp. 60, 2019. DOI: 10.1186/s40537-019-0197-0
-[7] I. Goodfellow, J. Pouget-Abadie, M. Mirza, B. Xu, D. Warde-Farley, S. Ozair, A. Courvile, Y. Bengio, "Generative Adversarial Networks", in Advances in Neural Information Processing Systems (NIPS), Montreal: Canada, pp. 2672-2680, 2014. DOI: 10.1145/3422622
-[8] M. Frid-Adar, O. Raviv, A. Amitai, I. Dar, H. Greenspan, "Synthetic Data Augmentation using GAN for improved medical image analysis", IEEE Transactions on Medical Imaging, Vol. 37, No. 10, pp. 2320-2331, 2018. DOI: 10.1109/ISBI.2018.8363576
+[7] I. Goodfellow, J. Pouget-Abadie, M. Mirza, B. Xu, D. Warde-Farley, S. Ozair, A. Courville, Y. Bengio, "Generative Adversarial Nets", in Advances in Neural Information Processing Systems (NIPS), Montreal: Canada, pp. 2672-2680, 2014
+[8] M. Frid-Adar, I. Diamant, E. Klang, M. Amitai, J. Goldberger, H. Greenspan, "GAN-based synthetic medical image augmentation for increased CNN performance in liver lesion classification", Neurocomputing, Vol. 321, pp. 321-331, 2018. DOI: 10.1016/j.neucom.2018.09.013
 [9] J. Ho, A. Jain, P. Abbeel, "Denoising Diffusion Probabilistic Models", in Advances in Neural Information Processing Systems (NIPS), Vancouver: Canada, pp. 6840-6851, 2020. DOI: 10.48550/arXiv.2006.11239
 [10] J. H. Yoon and C. H. Kim, "Conditional Diffusion Model based Data Augmentation Method for Efficient Classification in Class Imbalance Dataset", Journal of the Korea Institute of Information Technology, Vol. 22, No. 4, pp. 11-18, 2024. DOI: 10.14801/jkiit.2024.22.4.79
 
@@ -264,9 +264,9 @@ ROI 추출이 결함 주변 픽셀의 평균 밝기 기반으로만 이뤄져, �
 [1] Y. Torres, S. Nadeau, and K. Landau, "Classification and quantification of human error in manufacturing: A case study in complex manual assembly," Applied Sciences, Vol. 11, No. 2, Article No: 749, 2021. DOI: 10.3390/app11020749.
 [2] Q. Luo, X. Fang, L. Liu, C. Yang, and Y. Sun, "Automated visual defect detection for flat steel surface: A survey," IEEE Transactions On Instrumentation And Measurement, Vol. 69, No. 3, pp. 626–644, Mar. 2020. DOI: 10.1109/TIM.2019.2963555.
 [3] E. Cumbajin, N. Ruiz, P. Castillo, R. Moreno, L. Figueroa, N. Córdova, ..., A. Pineda, "A systematic review on deep learning with CNNs applied to surface defect detection," Journal Of Imaging, Vol. 9, No. 10, Article No: 193, 2023. DOI: 10.3390/jimaging9100193.
-[4] A. De Giorgio et al., "Systematic review of class imbalance problems in manufacturing domain with ML/DL solutions," Journal, 2023.
+[4] A. de Giorgio, G. Cola, and L. Wang, "Systematic review of class imbalance problems in manufacturing," Journal Of Manufacturing Systems, 2023.
 [5] X. Tao, X. Gong, X. Zhang, S. Yan, and C. Adak, "Deep learning for unsupervised anomaly localization in industrial images: A survey," IEEE Transactions On Instrumentation And Measurement, Vol. 71, pp. 1–21, 2022. DOI: 10.1109/TIM.2022.3196436.
-[6] A. Hernandez-Garcia and P. König, "Data augmentation: A comprehensive survey of modern approaches," Array, Vol. 16, Article No: 100258, 2022.
+[6] A. Mumuni and F. Mumuni, "Data augmentation: A comprehensive survey of modern approaches," Array, Vol. 16, Article No: 100258, 2022. DOI: 10.1016/j.array.2022.100258.
 [7] T. Kumar, R. Brennan, A. Mileo, and M. Bendechache, "Image data augmentation approaches: A comprehensive survey and future directions," IEEE Access, Vol. 12, pp. 187536–187571, 2024. DOI: 10.1109/ACCESS.2024.3470122.
 [8] Z. Hu et al., "Utilizing generative adversarial networks for image data augmentation and classification of semiconductor wafer dicing induced defects," arXiv, 2407.20268, 2024.
 [9] Y. Tai, Z. Huang, T. Peng, and Z. Zhang, "DefFiller: Mask-conditioned diffusion for salient steel surface defect generation," arXiv, 2412.15570, 2024.
@@ -403,40 +403,40 @@ AROMA는 여러 산업 도메인에 재설계 없이 일반화되는 자동화�
 
 ### 4.5 참고문헌
 
-[1] Rippel, O.; Merhof, D. Anomaly Detection for Automated Visual Inspection: A Review. In Bildverarbeitung in der Automation; Technologien für die intelligente Automation, Vol. 17; Springer, 2023. DOI: 10.1007/978-3-662-66769-9_1.
+[1] Rippel, O.; Merhof, D. Anomaly Detection for Automated Visual Inspection: A Review. In Bildverarbeitung in der Automation; Technologien für die intelligente Automation, Vol. 17; Springer, 2023; pp. 1–13. DOI: 10.1007/978-3-662-66769-9_1.
 [2] Hütten, N.; Alves Gomes, M.; Hölken, F.; Andricevic, K.; Meyes, R.; Meisen, T. Deep Learning for Automated Visual Inspection in Manufacturing and Maintenance: A Survey of Open-Access Papers. Applied System Innovation. 2024, 7(1), 11. DOI: 10.3390/asi7010011.
-[3] Bergmann, P.; Batzner, K.; Fauser, M.; Sattlegger, D.; Steger, C. The MVTec Anomaly Detection Dataset: A Comprehensive Real-World Dataset for Unsupervised Anomaly Detection. International Journal of Computer Vision. 2021, 129, 1038–1059. DOI: 10.1007/s11263-020-01400-4.
+[3] Bergmann, P.; Batzner, K.; Fauser, M.; Sattlegger, D.; Steger, C. The MVTec Anomaly Detection Dataset: A Comprehensive Real-World Dataset for Unsupervised Anomaly Detection. International Journal of Computer Vision. 2021, 129(4), 1038–1059. DOI: 10.1007/s11263-020-01400-4.
 [4] Shorten, C.; Khoshgoftaar, T. M. A Survey on Image Data Augmentation for Deep Learning. Journal of Big Data. 2019, 6, 60. DOI: 10.1186/s40537-019-0197-0.
 [5] Buda, M.; Maki, A.; Mazurowski, M. A. A Systematic Study of the Class Imbalance Problem in Convolutional Neural Networks. Neural Networks. 2018, 106, 249–259. DOI: 10.1016/j.neunet.2018.07.011.
-[6] Goodfellow, I.; Pouget-Abadie, J.; Mirza, M.; Xu, B.; Warde-Farley, D.; Ozair, S.; Courville, A.; Bengio, Y. Generative Adversarial Nets. NeurIPS. 2014. DOI: 10.48550/arXiv.1406.2661.
-[7] Ho, J.; Jain, A.; Abbeel, P. Denoising Diffusion Probabilistic Models. NeurIPS. 2020. DOI: 10.48550/arXiv.2006.11239.
-[8] Han, H. J.; Moon, I. Y. CASDA: Enhancing Steel Defect Detection Through Context-Aware Data Augmentation Framework. Applied Sciences. 2026, 16(12), 6137.
+[6] Goodfellow, I.; Pouget-Abadie, J.; Mirza, M.; Xu, B.; Warde-Farley, D.; Ozair, S.; Courville, A.; Bengio, Y. Generative Adversarial Nets. NeurIPS. 2014, pp. 2672–2680.
+[7] Ho, J.; Jain, A.; Abbeel, P. Denoising Diffusion Probabilistic Models. NeurIPS. 2020, 33, pp. 6840–6851.
+[8] Han, H. J.; Moon, I. Y. CASDA: Enhancing Steel Defect Detection Through Context-Aware Data Augmentation Framework. Applied Sciences. 2026, 16(12), 6137. DOI: 10.3390/app16126137.
 [9] Han, H. J.; Moon, I. Y. Research on Object Detection Model-Based Equipment Defect Detection Method. Journal of Advanced Navigation Technology. 2025, 29(6), 859–866. DOI: 10.12673/JANT.2025.29.6.859.
 [10] Roth, K.; Pemula, L.; Zepeda, J.; Schölkopf, B.; Brox, T.; Gehler, P. Towards Total Recall in Industrial Anomaly Detection. CVPR. 2022, pp. 14318–14328. DOI: 10.1109/CVPR52688.2022.01392.
 [11] Batzner, K.; Heckler, L.; König, R. EfficientAD: Accurate Visual Anomaly Detection at Millisecond-Level Latencies. WACV. 2024, pp. 128–138. DOI: 10.1109/WACV57701.2024.00020.
 [12] Liu, Z.; Zhou, Y.; Xu, Y.; Wang, Z. SimpleNet: A Simple Network for Image Anomaly Detection and Localization. CVPR. 2023, pp. 20402–20411. DOI: 10.1109/CVPR52729.2023.01954.
 [13] Deng, H.; Li, X. Anomaly Detection via Reverse Distillation from One-Class Embedding. CVPR. 2022, pp. 9737–9746. DOI: 10.1109/CVPR52688.2022.00951.
 [14] Li, C.-L.; Sohn, K.; Yoon, J.; Pfister, T. CutPaste: Self-Supervised Learning for Anomaly Detection and Localization. CVPR. 2021, pp. 9664–9674. DOI: 10.1109/CVPR46437.2021.00954.
-[15] Zavrtanik, V.; Kristan, M.; Skočaj, D. DRAEM—A Discriminatively Trained Reconstruction Embedding for Surface Anomaly Detection. ICCV. 2021, pp. 8310–8319. DOI: 10.1109/ICCV48922.2021.00822.
+[15] Zavrtanik, V.; Kristan, M.; Skočaj, D. DRAEM—A Discriminatively Trained Reconstruction Embedding for Surface Anomaly Detection. ICCV. 2021, pp. 8330–8339. DOI: 10.1109/ICCV48922.2021.00822.
 [16] Pérez, P.; Gangnet, M.; Blake, A. Poisson Image Editing. ACM Transactions on Graphics. 2003, 22(3), 313–318. DOI: 10.1145/882262.882269.
 [17] Zhang, G.; Cui, K.; Hung, T.-Y.; Lu, S. Defect-GAN: High-Fidelity Defect Synthesis for Automated Defect Inspection. WACV. 2021, pp. 2524–2534. DOI: 10.1109/WACV48630.2021.00257.
 [18] Niu, S.; Li, B.; Wang, X.; Lin, H. Defect Image Sample Generation With GAN for Improving Defect Recognition. IEEE Transactions on Automation Science and Engineering. 2020, 17(3), 1611–1622. DOI: 10.1109/TASE.2020.2967415.
 [19] Rombach, R.; Blattmann, A.; Lorenz, D.; Esser, P.; Ommer, B. High-Resolution Image Synthesis with Latent Diffusion Models. CVPR. 2022, pp. 10684–10695. DOI: 10.1109/CVPR52688.2022.01042.
 [20] Zhang, L.; Rao, A.; Agrawala, M. Adding Conditional Control to Text-to-Image Diffusion Models. ICCV. 2023, pp. 3836–3847. DOI: 10.1109/ICCV51070.2023.00355.
-[21] Dwibedi, D.; Misra, I.; Hebert, M. Cut, Paste and Learn: Surprisingly Easy Synthesis for Instance Detection. ICCV. 2017, pp. 1310–1319. DOI: 10.1109/ICCV.2017.146.
+[21] Dwibedi, D.; Misra, I.; Hebert, M. Cut, Paste and Learn: Surprisingly Easy Synthesis for Instance Detection. ICCV. 2017, pp. 1301–1310. DOI: 10.1109/ICCV.2017.146.
 [22] Ghiasi, G.; Cui, Y.; Srinivas, A.; Qian, R.; Lin, T.-Y.; Cubuk, E. D.; Le, Q. V.; Zoph, B. Simple Copy-Paste Is a Strong Data Augmentation Method for Instance Segmentation. CVPR. 2021, pp. 2918–2928. DOI: 10.1109/CVPR46437.2021.00294.
 [23] Dvornik, N.; Mairal, J.; Schmid, C. Modeling Visual Context Is Key to Augmenting Object Detection Datasets. ECCV. 2018, pp. 364–380. DOI: 10.1007/978-3-030-01258-8_23.
 [24] Cubuk, E. D.; Zoph, B.; Mané, D.; Vasudevan, V.; Le, Q. V. AutoAugment: Learning Augmentation Strategies from Data. CVPR. 2019, pp. 113–123. DOI: 10.1109/CVPR.2019.00020.
 [25] Cubuk, E. D.; Zoph, B.; Shlens, J.; Le, Q. V. RandAugment: Practical Automated Data Augmentation with a Reduced Search Space. CVPRW. 2020, pp. 702–703. DOI: 10.1109/CVPRW50498.2020.00359.
 [26] Ho, T. K.; Basu, M. Complexity Measures of Supervised Classification Problems. IEEE TPAMI. 2002, 24(3), 289–300. DOI: 10.1109/34.990132.
 [27] Silvestre-Blanes, J.; Albero-Albero, T.; Miralles, I.; Pérez-Llorens, R.; Moreno, J. A Public Fabric Database for Defect Detection Methods and Results. Autex Research Journal. 2019, 19(4), 363–374. DOI: 10.2478/aut-2019-0035.
-[28] Tabernik, D.; Šela, S.; Skvarč, J.; Skočaj, D. Segmentation-Based Deep-Learning Approach for Surface-Defect Detection. Journal of Intelligent Manufacturing. 2020, 31, 759–776. DOI: 10.1007/s10845-019-01476-x.
-[29] Severstal: Steel Defect Detection. Kaggle Competition. 2019. Available: <https://www.kaggle.com/c/severstal-steel-defect-detection>.
-[30] Huang, Y.; Qiu, C.; Yuan, K. Surface Defect Saliency of Magnetic Tile. The Visual Computer. 2020, 36, 85–96. DOI: 10.1007/s00371-018-1588-5.
+[28] Tabernik, D.; Šela, S.; Skvarč, J.; Skočaj, D. Segmentation-Based Deep-Learning Approach for Surface-Defect Detection. Journal of Intelligent Manufacturing. 2020, 31(3), 759–776. DOI: 10.1007/s10845-019-01476-x.
+[29] Severstal: Steel Defect Detection. Kaggle Competition. 2019. Available: <https://www.kaggle.com/c/severstal-steel-defect-detection> (accessed on 28 July 2026).
+[30] Huang, Y.; Qiu, C.; Yuan, K. Surface Defect Saliency of Magnetic Tile. The Visual Computer. 2020, 36(1), 85–96. DOI: 10.1007/s00371-018-1588-5.
 [31] Kirillov, A.; Mintun, E.; Ravi, N.; Mao, H.; Rolland, C.; Gustafson, L.; Xiao, T.; Whitehead, S.; Berg, A. C.; Lo, W.-Y.; Dollár, P.; Girshick, R. Segment Anything. ICCV. 2023, pp. 4015–4026. DOI: 10.1109/ICCV51070.2023.00371.
 [32] Redmon, J.; Divvala, S.; Girshick, R.; Farhadi, A. You Only Look Once: Unified, Real-Time Object Detection. CVPR. 2016, pp. 779–788. DOI: 10.1109/CVPR.2016.91.
-[33] Heusel, M.; Ramsauer, H.; Unterthiner, T.; Nessler, B.; Hochreiter, S. GANs Trained by a Two Time-Scale Update Rule Converge to a Local Nash Equilibrium. NeurIPS. 2017. DOI: 10.48550/arXiv.1706.08500.
-[34] Bińkowski, M.; Sutherland, D. J.; Arbel, M.; Gretton, A. Demystifying MMD GANs. ICLR. 2018. DOI: 10.48550/arXiv.1801.01401.
+[33] Heusel, M.; Ramsauer, H.; Unterthiner, T.; Nessler, B.; Hochreiter, S. GANs Trained by a Two Time-Scale Update Rule Converge to a Local Nash Equilibrium. NeurIPS. 2017, 30, pp. 6626–6637.
+[34] Bińkowski, M.; Sutherland, D. J.; Arbel, M.; Gretton, A. Demystifying MMD GANs. ICLR. 2018.
 [35] Zhang, R.; Isola, P.; Efros, A. A.; Shechtman, E.; Wang, O. The Unreasonable Effectiveness of Deep Features as a Perceptual Metric. CVPR. 2018, pp. 586–595. DOI: 10.1109/CVPR.2018.00068.
 
 ---
@@ -507,26 +507,27 @@ EB-YOLOv8에서는 CASDA가 mAP@0.5 0.3196으로 Baseline(+2.60 pp)과 Copy-Past
 ### 5.5 참고문헌
 
 [1] Rippel, O.; Merhof, D. Anomaly Detection for Automated Visual Inspection: A Review. Technologien für die intelligente Automation. 2023. DOI: 10.1007/978-3-662-66769-9_1.
-[2] Hütten, N.; Gomes, M. A.; Hölken, F.; Andricevic, K.; Meyes, R. Deep Learning for Automated Visual Inspection in Manufacturing and Maintenance: A Survey of Open-Access Papers. Applied System Innovation. 2024. DOI: 10.3390/asi7010011.
-[3] Bergmann, P.; Fauser, M.; Sattlegger, D.; Steger, C. MVTec AD A Comprehensive Real-World Dataset for Unsupervised Anomaly Detection. International Journal of Computer Vision. 2021. DOI: 10.1007/s11263-020-01400-4.
-[4] Zavrtanik, V.; Kristan, M.; Skočaj, D. DRAEM—A Discriminatively Trained Reconstruction Embedding for Surface Anomaly Detection. ICCV. 2021. DOI: 10.1109/ICCV48922.2021.00836.
+[2] Hütten, N.; Gomes, M. A.; Hölken, F.; Andricevic, K.; Meyes, R. Deep Learning for Automated Visual Inspection in Manufacturing and Maintenance: A Survey of Open-Access Papers. Applied System Innovation. 2024, 7(1), 11. DOI: 10.3390/asi7010011.
+[3] Bergmann, P.; Batzner, K.; Fauser, M.; Sattlegger, D.; Steger, C. The MVTec Anomaly Detection Dataset: A Comprehensive Real-World Dataset for Unsupervised Anomaly Detection. International Journal of Computer Vision. 2021, 129(4), 1038–1059. DOI: 10.1007/s11263-020-01400-4.
+[4] Zavrtanik, V.; Kristan, M.; Skočaj, D. DRAEM—A Discriminatively Trained Reconstruction Embedding for Surface Anomaly Detection. ICCV. 2021, pp. 8330–8339. DOI: 10.1109/ICCV48922.2021.00822.
 [5] Shorten, C.; Khoshgoftaar, T. M. A Survey on Image Data Augmentation for Deep Learning. Journal of Big Data. 2019. DOI: 10.1186/s40537-019-0197-0.
-[6] Goodfellow, I.; Pouget-Abadie, J.; Mirza, M.; Xu, B.; Warde-Farley, D.; Ozair, S.; Courville, A.; Bengio, Y. Generative Adversarial Nets. NeurIPS. 2014. DOI: 10.48550/arXiv.1406.2661.
-[7] Ho, J.; Jain, A.; Abbeel, P. Denoising Diffusion Probabilistic Models. NeurIPS. 2020. DOI: 10.48550/arXiv.2006.11239.
+[6] Goodfellow, I.; Pouget-Abadie, J.; Mirza, M.; Xu, B.; Warde-Farley, D.; Ozair, S.; Courville, A.; Bengio, Y. Generative Adversarial Nets. NeurIPS. 2014, pp. 2672–2680.
+[7] Ho, J.; Jain, A.; Abbeel, P. Denoising Diffusion Probabilistic Models. NeurIPS. 2020, 33, pp. 6840–6851.
 [8] Redmon, J.; Divvala, S.; Girshick, R.; Farhadi, A. You Only Look Once: Unified, Real-Time Object Detection. CVPR. 2016. DOI: 10.1109/CVPR.2016.91.
 [9] Ronneberger, O.; Fischer, P.; Brox, T. U-Net: Convolutional Networks for Biomedical Image Segmentation. MICCAI. 2015. DOI: 10.1007/978-3-319-24574-4_28.
 [10] Ruff, L.; Vandermeulen, R.; Görnitz, N.; Binder, A.; Müller, E.; Kloft, M. Deep One-Class Classification. ICML. 2018. DOI: 10.48550/arXiv.1802.06360.
 [11] Han, H.J.; Moon, I.Y. Research on Object Detection Model-Based Equipment Defect Detection Method. Journal of Advanced Navigation Technology. 2025, 29(6), 859–866. DOI: 10.12673/JANT.2025.29.6.859.
-[12] Dwibedi, D.; Misra, I.; Hebert, M. Cut, Paste and Learn: Surprisingly Easy Synthesis for Instance Detection. ICCV. 2017. DOI: 10.1109/ICCV.2017.328.
+[12] Dwibedi, D.; Misra, I.; Hebert, M. Cut, Paste and Learn: Surprisingly Easy Synthesis for Instance Detection. ICCV. 2017, pp. 1301–1310. DOI: 10.1109/ICCV.2017.146.
 [13] Zhang, L.; Rao, A.; Agrawala, M. Adding Conditional Control to Text-to-Image Diffusion Models. ICCV. 2023, pp. 3836–3847. DOI: 10.1109/ICCV51070.2023.00355.
 [14] Severstal Steel Defect Detection. Kaggle Competition. 2019. Available: <https://www.kaggle.com/competitions/severstal-steel-defect-detection>.
-[15] Frangi, A. F.; Niessen, W. J.; Vincken, K. L.; Viergever, M. A. Multiscale Vessel Enhancement Filtering. MICCAI. 1998, 130, 130–137. DOI: 10.1007/BFb0056195.
+[15] Frangi, A. F.; Niessen, W. J.; Vincken, K. L.; Viergever, M. A. Multiscale Vessel Enhancement Filtering. MICCAI. 1998, LNCS 1496, pp. 130–137. DOI: 10.1007/BFb0056195.
 [16] van der Walt, S.; Schönberger, J. L.; Nunez-Iglesias, J.; Boulogne, F.; Warner, J. D.; Yager, N.; Gouillart, E.; Yu, T. scikit-image: Image Processing in Python. PeerJ. 2014, 2, e453. DOI: 10.7717/peerj.453.
 [17] Rosenfeld, A.; Kak, A. C. Digital Picture Processing, 2nd ed.; Academic Press: New York, USA, 1982.
 [18] Ngan, H. Y. T.; Pang, G. K. H.; Yung, N. H. C. Automated Fabric Defect Detection—A Review. Image and Vision Computing. 2011, 29, 442–458. DOI: 10.1016/j.imavis.2011.02.002.
-[19] Weimer, D.; Scholz-Reiter, B.; Shpitalni, M. Design of deep convolutional neural network architectures for automated feature extraction in industrial inspection. CIRP Annals. 2016; Synthetic data augmentation for surface defect detection and classification using deep learning. Journal of Intelligent Manufacturing. 2022, 33, 1–17. DOI: 10.1007/s10845-020-01710-x.
-[20] Li, H.; Liu, Y.; Liu, C.; Pang, H.; Xu, K. A Few-Shot Steel Surface Defect Generation Method Based on Diffusion Models. Sensors. 2025, 25(10), 3038. DOI: 10.3390/s25103038.
-[21] Guclu, E.; Akin, E. Enhanced defect detection on steel surfaces using integrated residual refinement module with synthetic data augmentation. Measurement. 2025. PII: S0263224125004956.
+[19] Weimer, D.; Scholz-Reiter, B.; Shpitalni, M. Design of Deep Convolutional Neural Network Architectures for Automated Feature Extraction in Industrial Inspection. CIRP Annals. 2016, 65(1), 417–420. DOI: 10.1016/j.cirp.2016.04.072.
+[20] Jain, S.; Seth, G.; Paruthi, A.; Soni, U.; Kumar, G. Synthetic Data Augmentation for Surface Defect Detection and Classification Using Deep Learning. Journal of Intelligent Manufacturing. 2022, 33(4), 1007–1020. DOI: 10.1007/s10845-020-01710-x.
+[21] Li, H.; Liu, Y.; Liu, C.; Pang, H.; Xu, K. A Few-Shot Steel Surface Defect Generation Method Based on Diffusion Models. Sensors. 2025, 25(10), 3038. DOI: 10.3390/s25103038.
+[22] Guclu, E.; Akin, E. Enhanced defect detection on steel surfaces using integrated residual refinement module with synthetic data augmentation. Measurement. 2025. PII: S0263224125004956.
 
 ---
 
